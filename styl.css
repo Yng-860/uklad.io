@@ -1,0 +1,51 @@
+
+
+
+
+body {
+    margin: 0;
+}
+
+#layout {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+
+#top {
+    display: flex;
+    height: 150px;
+}
+
+#top-red {
+    background: red;
+    width: 70%;
+}
+
+#top-green {
+    background: #00c636;
+    width: 30%;
+}
+
+
+#middle {
+    flex: 1;
+    display: flex;
+}
+
+#middle-left {
+    background: #d0d0d0;
+    width: 70%;
+}
+
+#middle-right {
+    background: #00c636;
+    width: 30%;
+}
+
+
+#bottom {
+    background: peru;
+    height: 120px;
+}
